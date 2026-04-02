@@ -1,0 +1,5 @@
+# THE-MACHINE — Python dependencies
+# Install with: pip install -r requirements.txt
+
+psutil>=5.9.0       # Cross-platform system metrics
+colorama>=0.4.6     # Cross-platform ANSI color support (Windows safe)
